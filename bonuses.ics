@@ -1,0 +1,441 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MilesCompass//Bonuses//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Points transfer bonuses
+X-WR-CALDESC:Transfer bonuses from the banks to airlines and hotels\, check
+ ed by MilesCompass
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:amex_mr-virgin_atlantic_flying_club-2026-11-02@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261201
+SUMMARY:30% bonus: American Express Membership Rewards to Virgin Atlantic F
+ lying Club
+DESCRIPTION:Transfer American Express Membership Rewards points to Virgin A
+ tlantic Flying Club and get 30% more\, until 2026-11-30. Check the offer i
+ n your bank's app before you move points: transfers can't be undone.\nSour
+ ce: https://thepointsguy.com/credit-cards/current-transfer-bonuses/\nSee w
+ hat it means for your points: https://visheshchawla.github.io/milescompass
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:last-amex_mr-virgin_atlantic_flying_club-2026-11-02@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Last day: 30% bonus: American Express Membership Rewards to Virgin 
+ Atlantic Flying Club
+DESCRIPTION:Transfer American Express Membership Rewards points to Virgin A
+ tlantic Flying Club and get 30% more\, until 2026-11-30. Check the offer i
+ n your bank's app before you move points: transfers can't be undone.\nSour
+ ce: https://thepointsguy.com/credit-cards/current-transfer-bonuses/\nSee w
+ hat it means for your points: https://visheshchawla.github.io/milescompass
+ /
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last day: 30% bonus: American Express Membership Rewards to Vir
+ gin Atlantic Flying Club
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:amex_mr-marriott_bonvoy-2026-10-20@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261211
+SUMMARY:35% bonus: American Express Membership Rewards to Marriott Bonvoy
+DESCRIPTION:Transfer American Express Membership Rewards points to Marriott
+  Bonvoy and get 35% more\, until 2026-12-10. Check the offer in your bank'
+ s app before you move points: transfers can't be undone.\nSource: https://
+ thepointsguy.com/credit-cards/current-transfer-bonuses/\nSee what it means
+  for your points: https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:last-amex_mr-marriott_bonvoy-2026-10-20@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Last day: 35% bonus: American Express Membership Rewards to Marriot
+ t Bonvoy
+DESCRIPTION:Transfer American Express Membership Rewards points to Marriott
+  Bonvoy and get 35% more\, until 2026-12-10. Check the offer in your bank'
+ s app before you move points: transfers can't be undone.\nSource: https://
+ thepointsguy.com/credit-cards/current-transfer-bonuses/\nSee what it means
+  for your points: https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last day: 35% bonus: American Express Membership Rewards to Mar
+ riott Bonvoy
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:amex_mr-avianca_lifemiles-2026-11-16@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261217
+SUMMARY:10% bonus: American Express Membership Rewards to Avianca LifeMiles
+DESCRIPTION:Transfer American Express Membership Rewards points to Avianca 
+ LifeMiles and get 10% more\, until 2026-12-16. Check the offer in your ban
+ k's app before you move points: transfers can't be undone.\nSource: https:
+ //thepointsguy.com/credit-cards/current-transfer-bonuses/\nSee what it mea
+ ns for your points: https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:last-amex_mr-avianca_lifemiles-2026-11-16@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Last day: 10% bonus: American Express Membership Rewards to Avianca
+  LifeMiles
+DESCRIPTION:Transfer American Express Membership Rewards points to Avianca 
+ LifeMiles and get 10% more\, until 2026-12-16. Check the offer in your ban
+ k's app before you move points: transfers can't be undone.\nSource: https:
+ //thepointsguy.com/credit-cards/current-transfer-bonuses/\nSee what it mea
+ ns for your points: https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last day: 10% bonus: American Express Membership Rewards to Avi
+ anca LifeMiles
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chase_ur-aer_lingus_aerclub-2026-11-01@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261202
+SUMMARY:30% bonus: Chase Ultimate Rewards to Aer Lingus AerClub (Avios)
+DESCRIPTION:Transfer Chase Ultimate Rewards points to Aer Lingus AerClub (A
+ vios) and get 30% more\, until 2026-12-01. Check the offer in your bank's 
+ app before you move points: transfers can't be undone.\nSource: https://aw
+ ardwallet.com/news/credit-card-transfer-bonuses/\nSee what it means for yo
+ ur points: https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:last-chase_ur-aer_lingus_aerclub-2026-11-01@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Last day: 30% bonus: Chase Ultimate Rewards to Aer Lingus AerClub (
+ Avios)
+DESCRIPTION:Transfer Chase Ultimate Rewards points to Aer Lingus AerClub (A
+ vios) and get 30% more\, until 2026-12-01. Check the offer in your bank's 
+ app before you move points: transfers can't be undone.\nSource: https://aw
+ ardwallet.com/news/credit-card-transfer-bonuses/\nSee what it means for yo
+ ur points: https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last day: 30% bonus: Chase Ultimate Rewards to Aer Lingus AerCl
+ ub (Avios)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chase_ur-british_airways_club-2026-11-01@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261202
+SUMMARY:30% bonus: Chase Ultimate Rewards to British Airways Club (Avios)
+DESCRIPTION:Transfer Chase Ultimate Rewards points to British Airways Club 
+ (Avios) and get 30% more\, until 2026-12-01. Check the offer in your bank'
+ s app before you move points: transfers can't be undone.\nSource: https://
+ awardwallet.com/news/credit-card-transfer-bonuses/\nSee what it means for 
+ your points: https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:last-chase_ur-british_airways_club-2026-11-01@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Last day: 30% bonus: Chase Ultimate Rewards to British Airways Club
+  (Avios)
+DESCRIPTION:Transfer Chase Ultimate Rewards points to British Airways Club 
+ (Avios) and get 30% more\, until 2026-12-01. Check the offer in your bank'
+ s app before you move points: transfers can't be undone.\nSource: https://
+ awardwallet.com/news/credit-card-transfer-bonuses/\nSee what it means for 
+ your points: https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last day: 30% bonus: Chase Ultimate Rewards to British Airways 
+ Club (Avios)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chase_ur-iberia_club-2026-11-01@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261202
+SUMMARY:30% bonus: Chase Ultimate Rewards to Iberia Club (Avios)
+DESCRIPTION:Transfer Chase Ultimate Rewards points to Iberia Club (Avios) a
+ nd get 30% more\, until 2026-12-01. Check the offer in your bank's app bef
+ ore you move points: transfers can't be undone.\nSource: https://awardwall
+ et.com/news/credit-card-transfer-bonuses/\nSee what it means for your poin
+ ts: https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:last-chase_ur-iberia_club-2026-11-01@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Last day: 30% bonus: Chase Ultimate Rewards to Iberia Club (Avios)
+DESCRIPTION:Transfer Chase Ultimate Rewards points to Iberia Club (Avios) a
+ nd get 30% more\, until 2026-12-01. Check the offer in your bank's app bef
+ ore you move points: transfers can't be undone.\nSource: https://awardwall
+ et.com/news/credit-card-transfer-bonuses/\nSee what it means for your poin
+ ts: https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last day: 30% bonus: Chase Ultimate Rewards to Iberia Club (Avi
+ os)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chase_ur-ihg_one_rewards-2026-11-01@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261204
+SUMMARY:80% bonus: Chase Ultimate Rewards to IHG One Rewards
+DESCRIPTION:Transfer Chase Ultimate Rewards points to IHG One Rewards and g
+ et 80% more\, until 2026-12-03. Check the offer in your bank's app before 
+ you move points: transfers can't be undone.\nSource: https://awardwallet.c
+ om/news/credit-card-transfer-bonuses/\nSee what it means for your points: 
+ https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:last-chase_ur-ihg_one_rewards-2026-11-01@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Last day: 80% bonus: Chase Ultimate Rewards to IHG One Rewards
+DESCRIPTION:Transfer Chase Ultimate Rewards points to IHG One Rewards and g
+ et 80% more\, until 2026-12-03. Check the offer in your bank's app before 
+ you move points: transfers can't be undone.\nSource: https://awardwallet.c
+ om/news/credit-card-transfer-bonuses/\nSee what it means for your points: 
+ https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last day: 80% bonus: Chase Ultimate Rewards to IHG One Rewards
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chase_ur-wyndham_rewards-2026-11-01@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261204
+SUMMARY:30% bonus: Chase Ultimate Rewards to Wyndham Rewards
+DESCRIPTION:Transfer Chase Ultimate Rewards points to Wyndham Rewards and g
+ et 30% more\, until 2026-12-03. Check the offer in your bank's app before 
+ you move points: transfers can't be undone.\nSource: https://awardwallet.c
+ om/news/credit-card-transfer-bonuses/\nSee what it means for your points: 
+ https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:last-chase_ur-wyndham_rewards-2026-11-01@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Last day: 30% bonus: Chase Ultimate Rewards to Wyndham Rewards
+DESCRIPTION:Transfer Chase Ultimate Rewards points to Wyndham Rewards and g
+ et 30% more\, until 2026-12-03. Check the offer in your bank's app before 
+ you move points: transfers can't be undone.\nSource: https://awardwallet.c
+ om/news/credit-card-transfer-bonuses/\nSee what it means for your points: 
+ https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last day: 30% bonus: Chase Ultimate Rewards to Wyndham Rewards
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chase_ur-virgin_atlantic_flying_club-2026-11-17@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261231
+SUMMARY:40% bonus: Chase Ultimate Rewards to Virgin Atlantic Flying Club
+DESCRIPTION:Transfer Chase Ultimate Rewards points to Virgin Atlantic Flyin
+ g Club and get 40% more\, until 2026-12-30. Check the offer in your bank's
+  app before you move points: transfers can't be undone.\nSource: https://w
+ ww.insideflyer.com/posts/chase-adds-40-bonus-to-virgin-atlantic-transfers/
+ \nSee what it means for your points: https://visheshchawla.github.io/miles
+ compass/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:last-chase_ur-virgin_atlantic_flying_club-2026-11-17@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Last day: 40% bonus: Chase Ultimate Rewards to Virgin Atlantic Flyi
+ ng Club
+DESCRIPTION:Transfer Chase Ultimate Rewards points to Virgin Atlantic Flyin
+ g Club and get 40% more\, until 2026-12-30. Check the offer in your bank's
+  app before you move points: transfers can't be undone.\nSource: https://w
+ ww.insideflyer.com/posts/chase-adds-40-bonus-to-virgin-atlantic-transfers/
+ \nSee what it means for your points: https://visheshchawla.github.io/miles
+ compass/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last day: 40% bonus: Chase Ultimate Rewards to Virgin Atlantic 
+ Flying Club
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:citi_typ-turkish_miles_smiles-2026-11-01@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261201
+SUMMARY:40% bonus: Citi ThankYou Rewards to Turkish Airlines Miles&Smiles
+DESCRIPTION:Transfer Citi ThankYou Rewards points to Turkish Airlines Miles
+ &Smiles and get 40% more\, until 2026-11-30. Check the offer in your bank'
+ s app before you move points: transfers can't be undone.\nSource: https://
+ frequentmiler.com/40-percent-transfer-bonus-citi-thankyou-turkish-milesand
+ smiles/\nSee what it means for your points: https://visheshchawla.github.i
+ o/milescompass/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:last-citi_typ-turkish_miles_smiles-2026-11-01@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Last day: 40% bonus: Citi ThankYou Rewards to Turkish Airlines Mile
+ s&Smiles
+DESCRIPTION:Transfer Citi ThankYou Rewards points to Turkish Airlines Miles
+ &Smiles and get 40% more\, until 2026-11-30. Check the offer in your bank'
+ s app before you move points: transfers can't be undone.\nSource: https://
+ frequentmiler.com/40-percent-transfer-bonus-citi-thankyou-turkish-milesand
+ smiles/\nSee what it means for your points: https://visheshchawla.github.i
+ o/milescompass/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last day: 40% bonus: Citi ThankYou Rewards to Turkish Airlines 
+ Miles&Smiles
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capone_miles-flying_blue-2026-11-01@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261201
+SUMMARY:20% bonus: Capital One Miles to Air France-KLM Flying Blue
+DESCRIPTION:Transfer Capital One Miles points to Air France-KLM Flying Blue
+  and get 20% more\, until 2026-11-30. Check the offer in your bank's app b
+ efore you move points: transfers can't be undone.\nSource: https://awardwa
+ llet.com/news/credit-card-transfer-bonuses/\nSee what it means for your po
+ ints: https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:last-capone_miles-flying_blue-2026-11-01@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Last day: 20% bonus: Capital One Miles to Air France-KLM Flying Blu
+ e
+DESCRIPTION:Transfer Capital One Miles points to Air France-KLM Flying Blue
+  and get 20% more\, until 2026-11-30. Check the offer in your bank's app b
+ efore you move points: transfers can't be undone.\nSource: https://awardwa
+ llet.com/news/credit-card-transfer-bonuses/\nSee what it means for your po
+ ints: https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last day: 20% bonus: Capital One Miles to Air France-KLM Flying
+  Blue
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capone_miles-copa_connectmiles-2026-11-02@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261202
+SUMMARY:30% bonus: Capital One Miles to copa_connectmiles
+DESCRIPTION:Transfer Capital One Miles points to copa_connectmiles and get 
+ 30% more\, until 2026-12-01. Check the offer in your bank's app before you
+  move points: transfers can't be undone.\nSource: https://frequentmiler.co
+ m/copa-added-as-new-capital-one-transfer-partner/\nSee what it means for y
+ our points: https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:last-capone_miles-copa_connectmiles-2026-11-02@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Last day: 30% bonus: Capital One Miles to copa_connectmiles
+DESCRIPTION:Transfer Capital One Miles points to copa_connectmiles and get 
+ 30% more\, until 2026-12-01. Check the offer in your bank's app before you
+  move points: transfers can't be undone.\nSource: https://frequentmiler.co
+ m/copa-added-as-new-capital-one-transfer-partner/\nSee what it means for y
+ our points: https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last day: 30% bonus: Capital One Miles to copa_connectmiles
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capone_miles-qatar_privilege_club-2026-11-15@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261215
+SUMMARY:15% bonus: Capital One Miles to Qatar Airways Privilege Club (Avios
+ )
+DESCRIPTION:Transfer Capital One Miles points to Qatar Airways Privilege Cl
+ ub (Avios) and get 15% more\, until 2026-12-14. Check the offer in your ba
+ nk's app before you move points: transfers can't be undone.\nSource: https
+ ://awardwallet.com/news/credit-card-transfer-bonuses/\nSee what it means f
+ or your points: https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:last-capone_miles-qatar_privilege_club-2026-11-15@milescompass
+DTSTAMP:20261203T041825Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Last day: 15% bonus: Capital One Miles to Qatar Airways Privilege C
+ lub (Avios)
+DESCRIPTION:Transfer Capital One Miles points to Qatar Airways Privilege Cl
+ ub (Avios) and get 15% more\, until 2026-12-14. Check the offer in your ba
+ nk's app before you move points: transfers can't be undone.\nSource: https
+ ://awardwallet.com/news/credit-card-transfer-bonuses/\nSee what it means f
+ or your points: https://visheshchawla.github.io/milescompass/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last day: 15% bonus: Capital One Miles to Qatar Airways Privile
+ ge Club (Avios)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
