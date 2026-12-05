@@ -1,5 +1,5 @@
-/* MilesCompass service worker: works offline, and shows notifications. dfad68ee4e3a is set at build. */
-const CACHE = "mc-dfad68ee4e3a";
+/* MilesCompass service worker: works offline, and shows notifications. beb03a64b481 is set at build. */
+const CACHE = "mc-beb03a64b481";
 // Everything is relative to where the app lives, so it works at a domain's root or under a path (GitHub Pages).
 const BASE = new URL("./", self.location).pathname;
 const APP = BASE + "index.html";
